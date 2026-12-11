@@ -1,5 +1,5 @@
 Groww Value Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
-NAV: 10 Dec '26
+NAV: 11 Dec '26
 The expense ratio of this fund is 1.5%.
 Expense Ratio: 1.5%
 The benchmark index tracked by this fund is NIFTY 500 Total Return Index.
@@ -10,59 +10,60 @@ Reliance Industries Ltd
 Energy & Utilities
 State Bank of India
 Larsen & Toubro Ltd
-Net Receivables
-Net Receivables
 Max Financial Services Ltd
 Ujjivan Small Finance Bank Ltd
+Net Receivables
+Net Receivables
 SBI Life Insurance Company Ltd
 Sharda Motor Industries Ltd
 Consumer Discretionary
 Narayana Hrudayalaya Ltd
 Yatharth Hospital & Trauma Care Services Ltd.
+Vedanta Aluminium Metal Ltd
+Paradeep Phosphates Ltd
 Sagility India Ltd.
-Manipal Payment and Identity Solutions Ltd.
 Godrej Consumer Products Ltd
 Consumer Staples
-Gujarat Industries Power Company Ltd
-Energy & Utilities
-Vedanta Aluminium Metal Ltd
+Manipal Payment and Identity Solutions Ltd.
+Asset Reconstruction Company (India) Ltd.
 Hyundai Motor India Ltd.
 Consumer Discretionary
-Consumer Discretionary
-Shyam Metalics and Energy Ltd,
+Gujarat Industries Power Company Ltd
+Energy & Utilities
 LG Balakrishnan & Brothers Ltd
-Campus Activewear Ltd
-Consumer Discretionary
-Asset Reconstruction Company (India) Ltd.
-Hawkins Cookers Ltd
-Consumer Discretionary
-Tata Motors Ltd
 Consumer Discretionary
 Ultratech Cement Ltd
-Tech Mahindra Ltd
-Sun Pharmaceutical Industries Ltd
-Sanofi Consumer Healthcare India Ltd
+Hawkins Cookers Ltd
+Consumer Discretionary
+Campus Activewear Ltd
+Consumer Discretionary
+Apollo Hospitals Enterprise Ltd
+Tata Motors Ltd
+Consumer Discretionary
 Ashok Leyland Ltd
 Energy & Utilities
-KPIT Technologies Ltd
-Orient Electric Ltd
-Consumer Discretionary
+Sanofi Consumer Healthcare India Ltd
 J Kumar Infraprojects Ltd
 Elecon Engineering Company Ltd
+Orient Electric Ltd
+Consumer Discretionary
+KPIT Technologies Ltd
+Alembic Pharmaceuticals Ltd
 Techno Electric & Engineering Company Ltd
 Havells India Ltd
 Consumer Discretionary
-Alkem Laboratories Ltd
 OnEMI Technology Solutions Ltd.
-Alembic Pharmaceuticals Ltd
-Apollo Hospitals Enterprise Ltd
-Five-Star Business Finance Ltd
+Alkem Laboratories Ltd
 JK Lakshmi Cement Ltd
+Shyam Metalics and Energy Ltd,
+Five-Star Business Finance Ltd
 Tenneco Clean Air India Ltd.
 Consumer Discretionary
 Cholamandalam Financial Holdings Ltd
 Aptus Value Housing Finance India Ltd
 Escorts Kubota Ltd
+Crystal Crop Protection Ltd.
+Tamilnad Mercantile Bank Ltd
 Minimum investments
 Min. for 1st investment
 Min. for 2nd investment
@@ -137,7 +138,7 @@ Groww Banking & Financial Services Fund Direct Growth
 Groww Multicap Fund Direct Growth
 Groww Small Cap Fund Direct Growth
 Groww Value Fund Direct Growth
-Groww Value Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Saptarshee Chatterjee is the Current Fund Manager of Groww Value Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹7,416 Cr and the Latest NAV as of 10 Dec 2026 is ₹33.98.
+Groww Value Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Saptarshee Chatterjee is the Current Fund Manager of Groww Value Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹7,416 Cr and the Latest NAV as of 11 Dec 2026 is ₹34.09.
 The Groww Value Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500. Exit load of 1% if redeemed within 1 year.
 Investment Objective
 The Scheme seeks to generate returns through a combination of dividend income and capital appreciation by investing primarily in well-diversified portflio of value stocks.
