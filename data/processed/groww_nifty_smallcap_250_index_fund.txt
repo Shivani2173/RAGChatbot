@@ -7,275 +7,276 @@ Benchmark Index: NIFTY Smallcap 250 Total Return Index
 Fund size (AUM)
 Sona BLW Precision Forgings Ltd
 Consumer Discretionary
-Karur Vysya Bank Ltd
+Navin Fluorine International Ltd
 Ather Energy Ltd.
 Consumer Discretionary
-Navin Fluorine International Ltd
+Karur Vysya Bank Ltd
 Welspun Corp Ltd
-Gland Pharma Ltd
-Sterlite Technologies Ltd
-Central Depository Services (India) Ltd
 Consumer Staples
+Gland Pharma Ltd
+Central Depository Services (India) Ltd
 Sai Life Sciences Ltd.
+Anand Rathi Wealth Ltd
+City Union Bank Ltd
+PNB Housing Finance Ltd
+Sansera Engineering Ltd
+Consumer Discretionary
 Brookfield India Real Estate Trust REIT
 Real Estate Investment Trusts
 Ami Organics Ltd
-City Union Bank Ltd
-Anand Rathi Wealth Ltd
-PNB Housing Finance Ltd
 Krishna Institute Of Medical Sciences Ltd
-Sansera Engineering Ltd
-Consumer Discretionary
-Neuland Laboratories Ltd
-PTC Industries Ltd
-Poonawalla Fincorp Ltd
-TD Power Systems Ltd
-Manappuram Finance Ltd
-The Great Eastern Shipping Company Ltd
-Energy & Utilities
-Computer Age Management Services Ltd
-Craftsman Automation Ltd
-Consumer Discretionary
-Bandhan Bank Ltd
-Kalpataru Power Transmission Ltd
-Kirloskar Oil Engines Ltd
-MTAR Technologies Ltd
-Dr. Lal Pathlabs Ltd
-Piramal Pharma Ltd
-Nuvama Wealth Management Ltd
 Aegis Logistics Ltd
 Energy & Utilities
-Cholamandalam Financial Holdings Ltd
+Sterlite Technologies Ltd
+Neuland Laboratories Ltd
+Craftsman Automation Ltd
+Consumer Discretionary
+Poonawalla Fincorp Ltd
+Computer Age Management Services Ltd
+PTC Industries Ltd
+Bandhan Bank Ltd
+Dr. Lal Pathlabs Ltd
+The Great Eastern Shipping Company Ltd
+Energy & Utilities
+Kalpataru Power Transmission Ltd
+Piramal Pharma Ltd
 Amber Enterprises India Ltd
 Consumer Discretionary
-Syrma SGS Technology Ltd
-Star Health & Allied Insurance Co. Ltd
-Granules India Ltd
-Crompton Greaves Consumer Electricals Ltd
-Consumer Discretionary
-IIFL Finance Ltd
-Onesource Specialty Pharma Ltd
-Apollo Tyres Ltd
-Consumer Discretionary
-Himadri Speciality Chemical Ltd
-Carborundum Universal Ltd
-Data Patterns (India) Ltd
-KFin Technologies Ltd
-Tata Technologies Ltd
+TD Power Systems Ltd
+Nuvama Wealth Management Ltd
+Manappuram Finance Ltd
+Kirloskar Oil Engines Ltd
 Asahi India Glass Ltd
 Consumer Discretionary
+Cholamandalam Financial Holdings Ltd
+Apollo Tyres Ltd
+Consumer Discretionary
+IIFL Finance Ltd
+Star Health & Allied Insurance Co. Ltd
+Crompton Greaves Consumer Electricals Ltd
+Consumer Discretionary
+KFin Technologies Ltd
+Data Patterns (India) Ltd
+Himadri Speciality Chemical Ltd
+MTAR Technologies Ltd
+Syrma SGS Technology Ltd
+Tata Technologies Ltd
+Onesource Specialty Pharma Ltd
+Granules India Ltd
 Elgi Equipments Ltd
+Carborundum Universal Ltd
 Consumer Discretionary
-Deepak Nitrite Ltd
-Home First Finance Company India Ltd
 Aditya Infotech Ltd.
-Timken India Ltd
-Kaynes Technology India Ltd
 Brigade Enterprises Ltd
-Indraprastha Gas Ltd
-Energy & Utilities
-Sagility India Ltd.
-ZF Commercial Vehicle Control Systems India Ltd
-Consumer Discretionary
+Urban Company Ltd.
+Consumer Staples
+Timken India Ltd
 CarTrade Tech Ltd
 Consumer Discretionary
-Tata Chemicals Ltd
-Firstsource Solutions Ltd
-The Ramco Cements Ltd
-Adani Wilmar Ltd
-Consumer Staples
-Kajaria Ceramics Ltd
-Indiabulls Housing Finance Ltd
-HBL Power Systems Ltd
-Aarti Industries Ltd
-Castrol India Ltd
 Motherson Sumi Wiring India Ltd
-Inventurus Knowledge Solutions Ltd.
-Capri Global Capital Ltd
-KPIT Technologies Ltd
-ITD Cementation India Ltd
-Finolex Cables Ltd
-PG Electroplast Ltd
+Consumer Discretionary
+Sagility India Ltd.
+Deepak Nitrite Ltd
+Tata Chemicals Ltd
 Affle (India) Ltd
-Amara Raja Batteries Ltd
+The Ramco Cements Ltd
+Indraprastha Gas Ltd
+Energy & Utilities
+ZF Commercial Vehicle Control Systems India Ltd
 Consumer Discretionary
 Force Motors Ltd
+Deepak Fertilisers & Petrochemicals Corporation Ltd
+Kajaria Ceramics Ltd
+Emcure Pharmaceuticals Ltd.
 Gabriel India Ltd
 Consumer Discretionary
-Netweb Technologies India Ltd.
+Home First Finance Company India Ltd
+Adani Wilmar Ltd
+Consumer Staples
+Jyoti CNC Automation Ltd.
+Indiabulls Housing Finance Ltd
 Shyam Metalics and Energy Ltd,
-Usha Martin Ltd
+Belrise Industries Ltd.
+Consumer Discretionary
+PG Electroplast Ltd
+Finolex Cables Ltd
+ITD Cementation India Ltd
+Aarti Industries Ltd
+Castrol India Ltd
+Welspun India Ltd
+Consumer Discretionary
+Amara Raja Batteries Ltd
+Consumer Discretionary
+KPIT Technologies Ltd
+Firstsource Solutions Ltd
 ACME Solar Holdings Ltd.
 Energy & Utilities
 Indian Energy Exchange Ltd
-Energy & Utilities
-Emcure Pharmaceuticals Ltd.
-Belrise Industries Ltd.
-Consumer Discretionary
-Shriram Pistons & Rings Ltd
-Consumer Discretionary
-Jyoti CNC Automation Ltd.
-Natco Pharma Ltd
-Five-Star Business Finance Ltd
+Capri Global Capital Ltd
 Syngene International Ltd
+Kaynes Technology India Ltd
+Inventurus Knowledge Solutions Ltd.
+HBL Power Systems Ltd
+Netweb Technologies India Ltd.
+Zen Technologies Ltd
+Consumer Staples
+Usha Martin Ltd
+Engineers India Ltd
 Physicswallah Ltd.
 Consumer Staples
-Ola Electric Mobility Ltd.
-Consumer Discretionary
-Deepak Fertilisers & Petrochemicals Corporation Ltd
-Zen Technologies Ltd
-Chennai Petroleum Corporation Ltd
-Energy & Utilities
-Suven Pharmaceuticals Ltd
-Vijaya Diagnostic Centre Ltd
-Consumer Staples
-Azad Engineering Ltd.
-Engineers India Ltd
-Aptus Value Housing Finance India Ltd
-Welspun India Ltd
-Consumer Discretionary
-Balrampur Chini Mills Ltd
-Consumer Staples
 Ramkrishna Forgings Ltd
-CCL Products (India) Ltd
-Consumer Staples
+Suven Pharmaceuticals Ltd
+Energy & Utilities
+Natco Pharma Ltd
 Honasa Consumer Ltd.
 Consumer Staples
+Vijaya Diagnostic Centre Ltd
+Five-Star Business Finance Ltd
+Balrampur Chini Mills Ltd
+Consumer Staples
+Shriram Pistons & Rings Ltd
 Consumer Discretionary
-Honeywell Automation India Ltd
-Schneider Electric Infrastructure Ltd
-Energy & Utilities
-eClerx Services Ltd
-Whirlpool Of India Ltd
+Consumer Discretionary
+Ola Electric Mobility Ltd.
+Consumer Discretionary
+Aditya Birla Sun Life AMC Ltd
+The Jammu & Kashmir Bank Ltd
+Azad Engineering Ltd.
 Consumer Discretionary
 EID-Parry (India) Ltd
+Century Textiles & Industries Ltd
+IRB Infrastructure Developers Ltd
+Rubicon Research Ltd.
+Aptus Value Housing Finance India Ltd
+Choice International Ltd
+Can Fin Homes Ltd
+Honeywell Automation India Ltd
+CCL Products (India) Ltd
+Consumer Staples
+Garden Reach Shipbuilders & Engineers Ltd
 Jaiprakash Power Ventures Ltd
 Energy & Utilities
+Schneider Electric Infrastructure Ltd
+Sun TV Network Ltd
+Consumer Discretionary
+Chennai Petroleum Corporation Ltd
+Energy & Utilities
+Rainbow Childrens Medicare Ltd
+Lemon Tree Hotels Ltd
+Consumer Discretionary
 Bagmane Prime Office REIT
 Real Estate Investment Trusts
-IRB Infrastructure Developers Ltd
-Choice International Ltd
-Zensar Technologies Ltd
-Zee Entertainment Enterprises Ltd
+Whirlpool Of India Ltd
 Consumer Discretionary
-Rainbow Childrens Medicare Ltd
-Can Fin Homes Ltd
-Sun TV Network Ltd
+Zee Entertainment Enterprises Ltd
 Consumer Discretionary
 Mahanagar Gas Ltd
 Energy & Utilities
-Aditya Birla Sun Life AMC Ltd
+eClerx Services Ltd
+Poly Medicure Ltd
+Titagarh Wagons Ltd
+Paradeep Phosphates Ltd
+Aether Industries Ltd
+Zensar Technologies Ltd
 Gillette India Ltd
 Consumer Staples
-Rubicon Research Ltd.
-Garden Reach Shipbuilders & Engineers Ltd
-Consumer Discretionary
-Vedanta Power Ltd
-Paradeep Phosphates Ltd
-CreditAccess Grameen Ltd
-Poly Medicure Ltd
-Triveni Turbine Ltd
-Lemon Tree Hotels Ltd
-Consumer Discretionary
-Aether Industries Ltd
-Thangamayil Jewellery Ltd
-Consumer Discretionary
-Urban Company Ltd.
-Consumer Staples
-Century Textiles & Industries Ltd
-Consumer Discretionary
-Chambal Fertilisers & Chemicals Ltd
-Titagarh Wagons Ltd
-The Jammu & Kashmir Bank Ltd
-Consumer Staples
-Reliance Power Ltd
-Energy & Utilities
-Devyani International Ltd
-Consumer Discretionary
-Vedanta Oil and Gas Ltd
-Energy & Utilities
 Minda Corporation Ltd
 Consumer Discretionary
+Vedanta Power Ltd
+Energy & Utilities
 Central Bank of India
+Consumer Staples
+Action Construction Equipment Ltd
+Devyani International Ltd
+Consumer Discretionary
+Chambal Fertilisers & Chemicals Ltd
+Graphite India Ltd
+Triveni Turbine Ltd
+CreditAccess Grameen Ltd
+Consumer Discretionary
 Vardhman Textiles Ltd
 Consumer Discretionary
-Graphite India Ltd
-Godawari Power & Ispat Ltd
-Jubilant Ingrevia Ltd
-Caplin Point Laboratories Ltd
-DHFL VYSYA HOUSING FINANCE LIMITED EQ
+DOMS Industries Ltd.
 Intellect Design Arena Ltd
-Indiamart Intermesh Ltd
+Godawari Power & Ispat Ltd
+INOX INDIA LIMITED EQ
+Energy & Utilities
 Mahindra CIE Automotive Ltd
 Consumer Discretionary
-Zydus Wellness Ltd
-Consumer Staples
+Reliance Power Ltd
+Energy & Utilities
+Privi Speciality Chemicals Ltd
+Vedanta Oil and Gas Ltd
+Energy & Utilities
+Jubilant Ingrevia Ltd
+International Gemmological Institute (India) Ltd.
+Consumer Discretionary
+Canara HSBC Life Insurance Company Ltd.
+Indiamart Intermesh Ltd
 Tenneco Clean Air India Ltd.
 Consumer Discretionary
 Gravita India Ltd
-Canara HSBC Life Insurance Company Ltd.
-NMDC Steel Ltd.
-Vedanta Iron And Steel Ltd
-Privi Speciality Chemicals Ltd
-KEC International Ltd
-Aavas Financiers Ltd
-INOX INDIA LIMITED EQ
-Energy & Utilities
-Techno Electric & Engineering Company Ltd
-JM Financial Ltd
-Shipping Corporation Of India Ltd
-Concord Biotech Ltd.
-Action Construction Equipment Ltd
-DOMS Industries Ltd.
-Kirloskar Brothers Ltd
-Sarda Energy & Minerals Ltd
-International Gemmological Institute (India) Ltd.
-Consumer Discretionary
-HEG Graphite Ltd.
-Consumer Discretionary
-Olectra Greentech Ltd
-Sumitomo Chemical India Ltd
-The New India Assurance Co. Ltd
-Energy & Utilities
-Clean Max Enviro Energy Solutions Ltd.
-Energy & Utilities
+DHFL VYSYA HOUSING FINANCE LIMITED EQ
 JK Tyre & Industries Ltd
 Consumer Discretionary
 Allied Blenders And Distillers Ltd.
 Consumer Staples
-JSW Cement Ltd.
-Elecon Engineering Company Ltd
-Fractal Analytics Ltd.
-Brainbees Solutions Ltd.
+HEG Graphite Ltd
+Thangamayil Jewellery Ltd
 Consumer Discretionary
-Anupam Rasayan India Ltd
-Clean Science And Technology Ltd
-UTI Asset Management Company Ltd
-Gujarat Mineral Development Corporation Ltd
-Tejas Networks Ltd
-AFCONS INFRASTRUCTURE LIMITED EQ
-NUVOCO Vistas Corp Ltd
-Transformers & Rectifiers India Ltd
+Techno Electric & Engineering Company Ltd
+NMDC Steel Ltd.
+Aavas Financiers Ltd
+Zydus Wellness Ltd
+Consumer Staples
+Sarda Energy & Minerals Ltd
+JM Financial Ltd
+JSW Cement Ltd.
+Shipping Corporation Of India Ltd
 Aegis Vopak Terminals Ltd.
 Energy & Utilities
+Sumitomo Chemical India Ltd
+Caplin Point Laboratories Ltd
+Anupam Rasayan India Ltd
+Olectra Greentech Ltd
+Vedanta Iron And Steel Ltd
+Clean Max Enviro Energy Solutions Ltd.
+Energy & Utilities
+Elecon Engineering Company Ltd
+Consumer Discretionary
+Fractal Analytics Ltd.
+Kirloskar Brothers Ltd
+Energy & Utilities
+KEC International Ltd
+Gujarat Mineral Development Corporation Ltd
+Brainbees Solutions Ltd.
+Consumer Discretionary
 Emmvee Photovoltaic Power Ltd.
 Energy & Utilities
+NUVOCO Vistas Corp Ltd
+Concord Biotech Ltd.
+The New India Assurance Co. Ltd
+Ircon International Ltd
+UTI Asset Management Company Ltd
+AFCONS INFRASTRUCTURE LIMITED EQ
+Signatureglobal (India) Ltd.
+Tejas Networks Ltd
+Transformers & Rectifiers India Ltd
+Clean Science And Technology Ltd
 Swan Energy Ltd
 Consumer Discretionary
-Ircon International Ltd
+Consumer Discretionary
 Mangalore Refinery & Petrochemicals Ltd
 Energy & Utilities
-Tega Industries Ltd
-Prime Focus Ltd
-Consumer Discretionary
-Signatureglobal (India) Ltd.
-Consumer Discretionary
+Jupiter Wagons Ltd
 Avanti Feeds Ltd
 Consumer Staples
 BLS International Services Ltd
-Jupiter Wagons Ltd
-RHI Magnesita India Ltd
+Tega Industries Ltd
+Prime Focus Ltd
+Consumer Discretionary
 The India Cements Ltd
+RHI Magnesita India Ltd
 RailTel Corporation India Ltd
 Central Mine Planning & Design Institute Ltd.
 Jain Resource Recycling Ltd.
@@ -283,8 +284,6 @@ Consumer Discretionary
 Tata Teleservices (Maharashtra) Ltd
 Gallantt Metal Ltd
 Bharat Coking Coal Ltd.
-Ola Electric Mobility Ltd Right
-Consumer Discretionary
 Minimum investments
 Min. for 1st investment
 Min. for 2nd investment
@@ -385,7 +384,7 @@ Groww Arbitrage Fund Direct Growth
 Groww Nifty Private Bank Index Fund Direct Growth
 Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund Direct Growth
 Groww Nifty Smallcap 250 Index Fund Direct Growth
-Groww Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Aakash Ashokkumar Chauhan is the Current Fund Manager of Groww Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹7,416 Cr and the Latest NAV as of 11 Dec 2026 is ₹12.08.
+Groww Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Aakash Ashokkumar Chauhan is the Current Fund Manager of Groww Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,259 Cr and the Latest NAV as of 11 Dec 2026 is ₹12.08.
 The Groww Nifty Smallcap 250 Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500. Exit load of 0.25%, if redeemed within 7 days.
 Investment Objective
 The Scheme seeks to investment return that corresponds to the performance of Nifty Smallcap 250 Total Return Index subject to tracking error.
