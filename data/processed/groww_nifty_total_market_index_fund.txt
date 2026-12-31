@@ -1,5 +1,5 @@
 Groww Nifty Total Market Index Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
-NAV: 29 Dec '26
+NAV: 30 Dec '26
 The expense ratio of this fund is 0.65%.
 Expense Ratio: 0.65%
 The benchmark index tracked by this fund is Nifty Total Market Total Return Index.
@@ -148,7 +148,6 @@ Energy & Utilities
 Godrej Consumer Products Ltd
 Consumer Staples
 Embassy Office Parks REIT
-Real Estate Investment Trusts
 Aditya Birla Capital Ltd
 GMR Airports Infrastructure Ltd
 Shree Cement Ltd
@@ -217,7 +216,6 @@ Supreme Industries Ltd
 Sansera Engineering Ltd
 Consumer Discretionary
 Brookfield India Real Estate Trust REIT
-Real Estate Investment Trusts
 JSW Infrastructure Ltd
 Ami Organics Ltd
 Lloyds Metals and Energy Ltd
@@ -461,7 +459,6 @@ Shadowfax Technologies Ltd.
 Tilaknagar Industries Ltd
 Consumer Staples
 Bagmane Prime Office REIT
-Real Estate Investment Trusts
 Whirlpool Of India Ltd
 Consumer Discretionary
 Zee Entertainment Enterprises Ltd
@@ -856,8 +853,10 @@ Oswal Pumps Ltd.
 Responsive Industries Ltd
 SML Mahindra Ltd.- Rights Entitlement
 Consumer Discretionary
+Rights (Discount Offer)
 Resco Global Wind Services Pvt. Ltd.
 Energy & Utilities
+Payables (Due Out)
 Minimum investments
 Min. for 1st investment
 Min. for 2nd investment
@@ -963,7 +962,7 @@ Groww Nifty PSU Bank Index Fund Direct Growth
 Groww Nifty Private Bank Index Fund Direct Growth
 Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund Direct Growth
 Groww Nifty Total Market Index Fund Direct Growth
-Groww Nifty Total Market Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Shashi Kumar is the Current Fund Manager of Groww Nifty Total Market Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,259 Cr and the Latest NAV as of 29 Dec 2026 is ₹14.22.
+Groww Nifty Total Market Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Shashi Kumar is the Current Fund Manager of Groww Nifty Total Market Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,259 Cr and the Latest NAV as of 30 Dec 2026 is ₹14.08.
 The Groww Nifty Total Market Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500. Exit load of 0.25%, if redeemed within 7 days.
 Investment Objective
 The scheme seeks to achieve a return equivalent to the Nifty Total Market Index-TRI subject to tracking error. This index is diversified throughout the Indian market across sectors and market caps and aims to benefit from India's economic growth.

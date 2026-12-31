@@ -1,5 +1,5 @@
 Groww Nifty Smallcap 250 Index Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
-NAV: 29 Dec '26
+NAV: 30 Dec '26
 The expense ratio of this fund is 0.62%.
 Expense Ratio: 0.62%
 The benchmark index tracked by this fund is NIFTY Smallcap 250 Total Return Index.
@@ -22,7 +22,6 @@ PNB Housing Finance Ltd
 Sansera Engineering Ltd
 Consumer Discretionary
 Brookfield India Real Estate Trust REIT
-Real Estate Investment Trusts
 Ami Organics Ltd
 Krishna Institute Of Medical Sciences Ltd
 Aegis Logistics Ltd
@@ -165,7 +164,6 @@ Rainbow Childrens Medicare Ltd
 Lemon Tree Hotels Ltd
 Consumer Discretionary
 Bagmane Prime Office REIT
-Real Estate Investment Trusts
 Whirlpool Of India Ltd
 Consumer Discretionary
 Zee Entertainment Enterprises Ltd
@@ -284,6 +282,7 @@ Consumer Discretionary
 Tata Teleservices (Maharashtra) Ltd
 Gallantt Metal Ltd
 Bharat Coking Coal Ltd.
+Payables (Due Out)
 Minimum investments
 Min. for 1st investment
 Min. for 2nd investment
@@ -389,7 +388,7 @@ Groww Arbitrage Fund Direct Growth
 Groww Nifty Private Bank Index Fund Direct Growth
 Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund Direct Growth
 Groww Nifty Smallcap 250 Index Fund Direct Growth
-Groww Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Aakash Ashokkumar Chauhan is the Current Fund Manager of Groww Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,259 Cr and the Latest NAV as of 29 Dec 2026 is ₹11.88.
+Groww Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by Groww Mutual Fund. This scheme was made available to investors on 10 Apr 2008. Aakash Ashokkumar Chauhan is the Current Fund Manager of Groww Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,259 Cr and the Latest NAV as of 30 Dec 2026 is ₹11.70.
 The Groww Nifty Smallcap 250 Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500. Exit load of 0.25%, if redeemed within 7 days.
 Investment Objective
 The Scheme seeks to investment return that corresponds to the performance of Nifty Smallcap 250 Total Return Index subject to tracking error.
